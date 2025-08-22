@@ -1,0 +1,32 @@
+.grad{
+    width: 200px;
+    color: white;
+    background-image: linear-gradient(to right top, #00d37e, #00cbd3, #00b8ff, #008eff, #e112eb);
+}
+
+    body {
+      position: relative;
+      height: 100%;
+      margin:0;
+      padding:0;
+      
+      
+    }
+
+
+    .swiper {
+      width: 100%;
+      
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+   
+  

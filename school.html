@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body class="font-oriya">
+    <!-- Header -->
+    <header class="fixed lg:static top-0 w-full  bg-gray-50 z-50">
+        <div class=" w-full h-1 bg-[#65ABD6]"></div>
+        <div class="flex mt-1 justify-between items-center ">
+            <img src="/assets/logo/govt_logo-removebg-preview.png" alt="" class="h-14  sm:h-24 lg:h-32 ms-0.5 sm:ms-2">
+            <div class="flex flex-col items-center ">
+                <h1 class="font-semibold sm:font-medium text-[16px] sm:text-3xl lg:text-6xl font-oriya text-[#004AAD]">
+                    ସବିରା ସରକାରୀ ଉଚ୍ଚ ବିଦ୍ୟାଳୟ, ସବିରା</h1>
+
+                <h3 class="font-medium sm:text-2xl lg:text-5xl font-oriya sm:mt-4 text-[#BF008C]">ସ୍ଥାପିତ - ୧୯୭୩</h3>
+            </div>
+            <img src="/assets/logo/Golden Jubli Sabira High School.webp" alt="" class="size-16  sm:size-26 lg:size-34">
+        </div>
+        <nav class="bg-[#65ABD6] text-black">
+            <ul class="flex justify-evenly text-[10px] sm:text-xs lg:text-2xl py-1 font-medium  ">
+                <li class="hover:text-black  active:text-blue-600  active:bg-amber-300"><a href="/index.html">HOME</a>
+                </li>
+                <li class="hover:text-black  active:text-blue-600  active:bg-amber-300"><a href="">OUR SCHOOL</a></li>
+                <li class="hover:text-black  active:text-blue-600  active:bg-amber-300"><a
+                        href="/teachers.html">TEACHERS</a></li>
+                <li class="hover:text-black  active:text-blue-600  active:bg-amber-300"><a
+                        href="/student.html">STUDENTS</a></li>
+                <li class="hover:text-black  active:text-blue-600  active:bg-amber-300"><a
+                        href="/events.html">EVENTS</a></li>
+                <li class="hover:text-black  active:text-blue-600  active:bg-amber-300"><a href="/golden.html">GOLDEN
+                        JUBILEE</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero -->
+    <section class="relative overflow-hidden mt-24  lg:mt-0">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-b from-yellow-100 via-white to-white"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                <div>
+                    <p class="text-sm font-bold uppercase tracking-wider text-amber-700">ABOUT SCHOOL</p>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold leading-tight text-gray-900">ସବିରା ସରକାରୀ ଉଚ୍ଚ
+                        ବିଦ୍ୟାଳୟ ବିଷୟରେ</h2>
+                    <p class="mt-4 text-base sm:text-lg text-gray-700">ସବିରା, ସୋରୋ, ବାଳେଶ୍ୱରରେ ଅବସ୍ଥିତ ବିଦ୍ୟାଳୟଟି ୧୯୭୩
+                        ମସିହାରେ ଦୃଷ୍ଟିଭଙ୍ଗୀଶୀଳ <span class="font-semibold">ଗଣେଶ ମହାପାତ୍ର</span>ଙ୍କ ଦ୍ୱାରା ପ୍ରତିଷ୍ଠିତ।
+                        ପ୍ରଥମ ଦିନରୁ ଏହାକୁ କେବଳ ପାଠପଢ଼ାର ସ୍ଥାନ ନୁହେଁ, ଏକ <span
+                            class="font-semibold">ଜ୍ଞାନମନ୍ଦିର</span>—ଯେଉଁଠାରେ ଯୁବମନଙ୍କୁ ଶିକ୍ଷିତ, ଶିଷ୍ଟ ଓ ଦାୟୀତ୍ୱଶୀଳ
+                        ନାଗରିକ ଭାବେ ଗଢ଼ି ତୋଳାଯାଏ। ବର୍ଷାନୁବର୍ଷ ଉନ୍ନତି ସହିତ, ଏହା ଏହି ଅଞ୍ଚଳର ସମ୍ମାନିତ ସରକାରୀ ବିଦ୍ୟାଳୟମାନଙ୍କ
+                        ମଧ୍ୟରେ ଗଣ୍ୟ।</p>
+                    <p class="mt-3 text-gray-700">ପ୍ରତିଷ୍ଠାର ମୂଳ ଉଦ୍ଦେଶ୍ୟ ଥିଲା—ଗ୍ରାମୀଣ/ଅର୍ଧ-ଶହର ଅଞ୍ଚଳର ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ
+                        <span class="font-semibold">ଗୁଣୋତ୍ତମ ଶିକ୍ଷା</span> ଦେଇ ସଶକ୍ତ କରିବା; ରାଷ୍ଟ୍ର ଗଢ଼ିବାର ଲକ୍ଷ୍ୟରେ
+                        ମୂଲ୍ୟବୋଧ ଓ ଶିଷ୍ଟାଚାର ସହିତ ନୂତନ ପିଢ଼ୀ ସୃଷ୍ଟି କରିବା।
+                    </p>
+                </div>
+                <div class="relative">
+                    <div
+                        class="aspect-[4/3] rounded-3xl bg-gradient-to-tr shadow-inner grid place-content-center text-6xl">
+                        <img src="/2e1d692e-b47d-4f28-a7ad-781e3becda0b_result.webp" alt=""
+                            class="bg-cover aspect-[4/3] rounded-3xl">
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow p-4 border border-gray-200">
+                        <p class="text-sm font-semibold">Established • 1973</p>
+                        <p class="text-xs text-gray-600">Sabira • Soro • Balasore</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Journey -->
+    <section id="journey" class="py-12 sm:py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="mb-8">
+                <h3 class="text-2xl sm:text-3xl font-bold text-gray-900">🌟 ୫୦ ବର୍ଷର ସୁନାଳି ଯାତ୍ରା</h3>
+                <p class="mt-3 text-gray-700">୧୯୭୩ ରୁ ୨୦୨୩ ପର୍ଯ୍ୟନ୍ତ, ବିଦ୍ୟାଳୟ ୫ଟି ଦଶକ ଅତିକ୍ରମ କରି ଶିକ୍ଷା, ଚିକିତ୍ସା,
+                    ଇଞ୍ଜିନିୟରିଂ, ପ୍ରଶାସନ, ସେନାବାହିନୀ, ବ୍ୟବସାୟ ଓ ସମାଜସେବାରେ ଅବଦାନୀ ହଜାରୋ ପୂର୍ବତନ ଛାତ୍ର ଦେଇଛି। ୨୭–୨୯
+                    ଡିସେମ୍ବର ୨୦୨୩ରେ ପାଳିତ ସୁବର୍ଣ୍ଣ ଜୁବିଲି ବିଦ୍ୟାଳୟର ଐତିହ୍ୟ, ଶିକ୍ଷକ-କର୍ମଚାରୀ-ଛାତ୍ର-ଅଭିଭାବକ ଓ ସମୁଦାୟର
+                    ସଂଘବଦ୍ଧ ପ୍ରୟାସକୁ ସମ୍ମାନ ଦେଲା।</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-white border border-gray-200 shadow-sm">
+                    <p class="text-4xl">📅</p>
+                    <h4 class="mt-3 font-semibold text-lg">୧୯୭୩ → ଆରମ୍ଭ</h4>
+                    <p class="mt-2 text-sm text-gray-700">ସାଧାରଣ ସୁବିଧାରୁ ଆରମ୍ଭ; ଜ୍ଞାନ, ଶିଷ୍ଟାଚାର ଓ ମୂଲ୍ୟବୋଧ ଆମର ଭିତି।
+                    </p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white border border-gray-200 shadow-sm">
+                    <p class="text-4xl">🎉</p>
+                    <h4 class="mt-3 font-semibold text-lg">୨୦୨୩ → ସୁବର୍ଣ୍ଣ ଜୁବିଲି</h4>
+                    <p class="mt-2 text-sm text-gray-700">ସାଂସ୍କୃତିକ ଅନୁଷ୍ଠାନ, ପ୍ରଦର୍ଶନୀ, ଆଲୁମ୍ନାଇ ମିଟ୍ ଓ ସମୁଦାୟ
+                        ସହଭାଗୀତା।</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white border border-gray-200 shadow-sm">
+                    <p class="text-4xl">🚀</p>
+                    <h4 class="mt-3 font-semibold text-lg">ଆଗାମୀ ଯୁଗ</h4>
+                    <p class="mt-2 text-sm text-gray-700">ପାରମ୍ପରିକ ଐତିହ୍ୟ ସହ ନବୀନତା—ଶିକ୍ଷାର ଗୁଣଉନ୍ନତି ଓ ସୁଯୋଗ।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Modern Transformation -->
+    <section id="modern" class="py-12 sm:py-16 bg-white border-y border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid md:grid-cols-2 gap-10 items-start">
+                <div>
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-900">🚀 ଆଧୁନିକ ପରିବର୍ତ୍ତନ</h3>
+                    <p class="mt-3 text-gray-700">ଓଡ଼ିଶା ସରକାରଙ୍କ <span class="font-semibold">5T School Transformation
+                            Programme</span> ଓ <span class="font-semibold">Mo School Abhiyan</span> ଅନ୍ତର୍ଗତ ଆମ ବିଦ୍ୟାଳୟ
+                        ଆଧୁନିକତାକୁ ଆଲିଙ୍ଗନ କରିଛି।</p>
+                    <ul class="mt-4 space-y-2 text-gray-700 list-disc list-inside">
+                        <li>ସ୍ମାର୍ଟ କ୍ଲାସ୍, ଆଧୁନିକ ଲାବ୍ ଓ ଉନ୍ନତ ପ୍ରାଚୀରାଭିନ୍ୟାସ</li>
+                        <li>ପ୍ରଯୁକ୍ତି, ପ୍ରତ୍ରାନ୍ତର, ଦଳୀୟତା, ସମୟ ଓ ପରିବର୍ତ୍ତନ—5T ର ମୂଳାଧାର</li>
+                        <li>ଆଲୁମ୍ନାଇ ଓ ସମୁଦାୟର ସକ୍ରିୟ ସହଭାଗୀତା</li>
+                    </ul>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-white to-amber-50 border border-amber-200 shadow-sm">
+                    <h4 class="font-semibold text-lg">🧩 ଅନ୍ଭବର ଉନ୍ନତି</h4>
+                    <p class="mt-2 text-sm text-gray-700">ପାରମ୍ପରିକ ମୂଲ୍ୟବୋଧ ସହ ଆଧୁନିକ ଆଭିଗମ—ଶିକ୍ଷା ଅନୁଭବ ଅଧିକ ଆକର୍ଷକ,
+                        ଆନ୍ତର୍କ୍ରିୟାତ୍ମକ ଓ ପ୍ରସଙ୍ଗିକ।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Values -->
+
+
+    <!-- Legacy -->
+    <section id="legacy" class="py-12 sm:py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div
+                class="rounded-3xl border border-gray-200 p-6 sm:p-8 shadow-sm bg-gradient-to-tr from-amber-50 to-white">
+                <h3 class="text-2xl sm:text-3xl font-bold text-gray-900">🏅 ରାଷ୍ଟ୍ର ଗଢ଼ିବାର ଐତିହ୍ୟ</h3>
+                <p class="mt-3 text-gray-700">୫୦ ବର୍ଷ ଧରି ବିଦ୍ୟାଳୟ “<span class="font-semibold">ରାଷ୍ଟ୍ର ଗଢ଼ିବା, ଭବିଷ୍ୟତ
+                        ସୃଷ୍ଟି କରିବା</span>” ମନ୍ତ୍ରକୁ ଅନୁସରିଛି। ଆମ ଆଲୁମ୍ନାଇ ଦେଶର ବିଭିନ୍ନ କ୍ଷେତ୍ରରେ ସେବା ଦେଇ ବିଦ୍ୟାଳୟର
+                    ନାମକୁ ଉଜ୍ଜ୍ୱଳ କରୁଛନ୍ତି। ସୁବର୍ଣ୍ଣ ଜୁବିଲି ପରେ ଆମେ ପାରମ୍ପରିକ ଐତିହ୍ୟକୁ ଅଟୁଳ ରଖି ନବୀନତା, ପରିବର୍ତ୍ତନ ଓ
+                    ସୁଯୋଗକୁ ସ୍ୱୀକାର କରୁଛୁ।</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sections container -->
+
+
+    <header class="max-w-6xl mx-auto p-6">
+        <h1 class="text-3xl md:text-4xl font-extrabold">📜 ସବିରା ସରକାରୀ ଉଚ୍ଚ ବିଦ୍ୟାଳୟ</h1>
+        <p class="mt-2 text-sm text-gray-600">Our Journey — 1973 to present</p>
+    </header>
+
+
+
+    <main class=" p-4 space-y-6 flex items-center justify-evenly flex-col lg:flex-row">
+
+        <section class="flex flex-col ">
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">1973 – ଭିତିଭୂମି</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>ସ୍ଥାପନା — Ganesh Mahapatra</li>
+                    <li>ଗ୍ରାମୀଣ ଓ ଅର୍ଦ୍ଧ-ଶହରୀୟ ଶିଶୁଙ୍କୁ ଶିକ୍ଷା</li>
+                    <li>ମୋଟୋ: "ରାଷ୍ଟ୍ର ଗଢ଼ିବା, ଭବିଷ୍ୟତ ସୃଷ୍ଟି କରିବା"</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">1970s–1980s – ପ୍ରାରମ୍ଭିକ ବିକାଶ</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>ସାଧାରଣ କ୍ଲାସ୍‌ରୁମ୍ ଓ ସୀମିତ ସାଧନ</li>
+                    <li>ସମର୍ପିତ ଶିକ୍ଷକମାନଙ୍କ ପରିଶ୍ରମ</li>
+                    <li>ପୂର୍ବତନ ଛାତ୍ରମାନେ ବିଭିନ୍ନ କ୍ଷେତ୍ରରେ ସେବା</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">1990s – ଉନ୍ନତିର ପରିଚୟ</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>ଜିଲ୍ଲାସ୍ତରରେ ଭଲ ପରିଣାମ</li>
+                    <li>କ୍ରୀଡ଼ା, ସ୍କାଉଟ୍, ସାଂସ୍କୃତିକ କାର୍ଯ୍ୟକଳାପ</li>
+                    <li>ଶିଷ୍ଟାଚାର ଓ ସମଗ୍ର ବିକାଶ</li>
+                </ul>
+            </section>
+        </section>
+
+        <section class="flex flex-col ">
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">2000s – ନୂଆ ଶତାବ୍ଦୀ</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>ଆଧୁନିକ କ୍ଲାସ୍‌ରୁମ୍, ଲାବ୍, ପୁସ୍ତକାଳୟ</li>
+                    <li>ରାଜ୍ୟ/ଜାତୀୟ ପ୍ରତିଯୋଗିତାରେ ସଫଳତା</li>
+                    <li>ପୂର୍ବତନ ଛାତ୍ରଙ୍କ ସହଯୋଗ</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">2010s – ଆଧୁନିକ ଶିକ୍ଷା</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>କମ୍ପ୍ୟୁଟର ଶିକ୍ଷା ଓ ଡିଜିଟାଲ ଟୁଲ୍</li>
+                    <li>Mo School Abhiyan ରେ ସମାଜର ଯୋଗଦାନ</li>
+                    <li>ସ୍ୱଚ୍ଛତା ଅଭିଯାନ, ବୃକ୍ଷରୋପଣ, ସଚେତନତା</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">2020–2023 – ପରିବର୍ତ୍ତନର ଯୁଗ</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>5T Transformation: ସ୍ମାର୍ଟ କ୍ଲାସ୍, ଲାବ୍</li>
+                    <li>ଡିଜିଟାଲ ଶିକ୍ଷା ଓ ପ୍ରୋଜେକ୍ଟ ଆଧାରିତ ପାଠଦାନ</li>
+                    <li>27–29 Dec 2023 — ସୁବର୍ଣ୍ଣ ଜୟନ୍ତୀ</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-lg font-semibold text-indigo-600">2024 & Beyond – ଭବିଷ୍ୟତ</h2>
+                <ul class="list-disc pl-5 text-sm mt-1 lg:text-xl">
+                    <li>ଶିକ୍ଷା, କ୍ରୀଡ଼ା, ସହପାଠ କାର୍ଯ୍ୟକଳାପରେ ଅଗ୍ରଗତି</li>
+                    <li>21st Century Skills ସହିତ ପ୍ରସ୍ତୁତି</li>
+                    <li>ଭବିଷ୍ୟତର ନେତା ଓ ଦାୟିତ୍ୱଶୀଳ ନାଗରିକ</li>
+                </ul>
+            </section>
+        </section>
+    </main>
+
+
+
+
+    <section class="space-y-3 lg:space-y-8">
+         <h1 class=" bg-amber-200 lg:text-4xl font-bold text-center p-5 text-xl">SCHOOL INFRASTRUCTURE</h1>
+        <div class="flex  justify-center lg:justify-evenly flex-col items-center lg:flex-row gap-y-8 flex-wrap gap-x-5">
+            <div class="  flex flex-col  rounded-2xl bg-sky-50 shadow-2xl">
+                <div class="swiper mySwiper w-[300px] h-[300px] lg:w-[600px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808145939_result.webp"
+                                class="h-[300px] lg:w-[600px] rounded-2xl w-[400px]" />
+
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="/assets/about/IMG20250808150121_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808150129_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808150303_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+                <div class=" w-[300px] p-3 lg:w-[600px]">
+                    <h3 class="text-xl font-semibold text-gray-800 text-center">📚 ଲାଇବ୍ରେରୀ (ପୁସ୍ତକାଳୟ)</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        ପାଠ୍ୟପୁସ୍ତକ, ସାହିତ୍ୟ, ପତ୍ରିକା ଓ ଖବରକାଗଜ ସହିତ ଆଧୁନିକ ପୁସ୍ତକାଳୟ<br>
+
+                        ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଅଲଗା ପଢ଼ିବା କ୍ଷେତ୍ର
+                    </p>
+                </div>
+
+            </div>
+
+            <!--  -->
+
+            <div class="  flex flex-col  rounded-2xl bg-sky-50 shadow-2xl">
+                <div class="swiper mySwiper w-[300px] h-[300px] lg:w-[600px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725160403_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="/assets/about/IMG20250808143646_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808143537_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808151050_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+                <div class=" w-[300px] p-3 lg:w-[600px]">
+                    <h3 class="text-xl font-semibold text-gray-800 text-center">💻 ଆଇ.ଟି.ସି ଲ୍ୟାବ୍</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        କମ୍ପ୍ୟୁଟର, ଇଣ୍ଟରନେଟ୍ ସୁବିଧା ଓ ସ୍ମାର୍ଟ ଡିଭାଇସ୍<br>
+
+                        ଡିଜିଟାଲ୍ ଶିକ୍ଷା ଓ ଇ-ଲର୍ଣ୍ଣିଂ ପାଇଁ ପୂର୍ଣ୍ଣ ସଜ୍ଜିତ
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="  flex flex-col  rounded-2xl bg-sky-50 shadow-2xl">
+                <div class="swiper mySwiper w-[300px] h-[300px] lg:w-[600px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725144230_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="/assets/about/IMG20250808131241_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725145815_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808131113_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+                <div class=" w-[300px] p-3 lg:w-[600px]">
+                    <h3 class="text-xl font-semibold text-gray-800 text-center">🔬ବିଜ୍ଞାନ ଲାବରେଟରୀ</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        ଭୌତିକ, ରସାୟନ ଓ ଜୀବବିଜ୍ଞାନ ଲ୍ୟାବ୍<br>
+
+                        ମଡେଲ୍, ନମୁନା, କେମିକାଲ୍ ଓ ମାଇକ୍ରୋସ୍କୋପ୍ ସହିତ ସଜ୍ଜିତ
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+        <div class="flex  justify-center lg:justify-evenly flex-col items-center lg:flex-row gap-y-8 flex-wrap gap-x-5">
+            <div class="  flex flex-col  rounded-2xl bg-sky-50 shadow-2xl">
+                <div class="swiper mySwiper w-[300px] h-[300px] lg:w-[600px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725151332_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="/assets/about/IMG20250725154853_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725154914_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725154039_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+                <div class=" w-[300px] p-3 lg:w-[600px]">
+                    <h3 class="text-xl font-semibold text-gray-800 text-center">🖥️ ସ୍ମାର୍ଟ କ୍ଲାସ୍ରୁମ୍</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        ପ୍ରୋଜେକ୍ଟର୍, ସ୍ମାର୍ଟ ବୋର୍ଡ ଓ ଅଡିଓ-ଭିଜୁଆଲ୍ ପାଠାଦାନ<br>
+
+ଡିଜିଟାଲ୍ କଣ୍ଟେଣ୍ଟ ଦ୍ୱାରା ଆଧୁନିକ ଶିକ୍ଷା
+                    </p>
+                </div>
+
+            </div>
+
+            <!--  -->
+
+            <div class="  flex flex-col  rounded-2xl bg-sky-50 shadow-2xl">
+                <div class="swiper mySwiper w-[300px] h-[300px] lg:w-[600px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808144719_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="/assets/about/IMG20250808133832_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808134309_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808152108_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+                <div class=" w-[300px] p-3 lg:w-[600px]">
+                    <h3 class="text-xl font-semibold text-gray-800 text-center">🚰 ଶୁଦ୍ଧ ପାଣି ପାନ ସୁବିଧା </h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        🍲 ମିଡ୍-ଡେ ମିଲ୍ ସୁବିଧା<br>
+                        🚻 ଶୌଚାଳୟ ଓ ସ୍ୱଚ୍ଛତା
+
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="  flex flex-col  rounded-2xl bg-sky-50 shadow-2xl">
+                <div class="swiper mySwiper w-[300px] h-[300px] lg:w-[600px]">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725165325_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+
+                        </div>
+                        <div class="swiper-slide ">
+                            <img src="/assets/about/IMG20250725154853_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250725145815_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/assets/about/IMG20250808131113_result.webp"
+                                class="h-[300px] w-[400px] rounded-2xl lg:w-[600px]" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+                <div class=" w-[300px] p-3 lg:w-[600px]">
+                    <h3 class="text-xl font-semibold text-gray-800 text-center">⚽ ଖେଳମାଠ ଓ କ୍ରୀଡା</h3>
+                    <p class="text-gray-600 mt-2 text-sm">
+                        🌳 ପରିବେଶ-ବନ୍ଧୁ କ୍ୟାମ୍ପସ୍<br>
+                        ବାହ୍ୟ କ୍ରିୟାକଳାପ ଓ ବୃହତ କ୍ରୀଡା କାର୍ଯ୍ୟକ୍ରମ
+
+                        
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 text-gray-900 px-6 py-12">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- About Section -->
+    <div class="animate-slide-left">
+      <h2 class="text-2xl font-extrabold mb-4 text-white">About Sabira Govt High School</h2>
+      <p class="text-sm text-white/90">
+        Celebrating over <span class="font-bold">50 years of excellence</span> in shaping young minds.  
+        Recognized as a <span class="font-bold underline">5T Model School</span>—focused on <span class="italic">Transparency, Technology, Teamwork, Time & Transformation</span>.  
+        Active participant in <span class="font-bold underline">Mo School Abhiyan</span> and holistic programs including <span class="font-bold">Scouts & Guides</span>.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="animate-slide-bottom">
+      <h2 class="text-2xl font-extrabold mb-4 text-white">Quick Links</h2>
+      <ul class="space-y-2 text-sm text-white/90">
+        <li><a href="#" class="hover:text-gray-900 hover:bg-white px-2 py-1 rounded transition">Home</a></li>
+        <li><a href="#" class="hover:text-gray-900 hover:bg-white px-2 py-1 rounded transition">About Us</a></li>
+        <li><a href="#" class="hover:text-gray-900 hover:bg-white px-2 py-1 rounded transition">Admissions</a></li>
+        <li><a href="#" class="hover:text-gray-900 hover:bg-white px-2 py-1 rounded transition">Academics</a></li>
+        <li><a href="#" class="hover:text-gray-900 hover:bg-white px-2 py-1 rounded transition">Gallery</a></li>
+        <li><a href="#" class="hover:text-gray-900 hover:bg-white px-2 py-1 rounded transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info & Map -->
+    <div class="animate-slide-left">
+      <h2 class="text-2xl font-extrabold mb-4 text-white">Contact Info</h2>
+      <p class="text-sm text-white/90 mb-2">📍 Sabira Govt High School, Sabira, Soro, Balasore, Odisha, India</p>
+      <p class="text-sm text-white/90 mb-2">📞 +91-7735481329</p>
+      <p class="text-sm text-white/90 mb-2">✉ info@sabiraghschool.edu.in</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.9032459848304!2d86.63035707526237!3d21.238015980464148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1c726fced52cab%3A0xef3a25885175999b!2sSabira%20High%20School%20Sabira!5e1!3m2!1sen!2sin!4v1755879473375!5m2!1sen!2sin" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Achievements & Social Media -->
+    <div class="animate-slide-left">
+      <h2 class="text-2xl font-extrabold mb-4 text-white">Our Achievements</h2>
+      <ul class="space-y-3 text-sm text-white/90 mb-4">
+        <li class="flex items-center animate-slide-left">
+          <span class="bg-yellow-300 text-gray-900 px-2 py-1 rounded-full text-xs font-bold mr-2 animate-bounce-badge animate-glow">🏆 50 Yrs</span>
+          <span>Years of Excellence</span>
+        </li>
+        <li class="flex items-center animate-slide-left">
+          <span class="bg-yellow-300 text-gray-900 px-2 py-1 rounded-full text-xs font-bold mr-2 animate-bounce-badge">📘 5T</span>
+          <span>Model School</span>
+        </li>
+        <li class="flex items-center animate-slide-left">
+          <span class="bg-yellow-300 text-gray-900 px-2 py-1 rounded-full text-xs font-bold mr-2 animate-bounce-badge">🎓 Mo</span>
+          <span>School Abhiyan Participant</span>
+        </li>
+        <li class="flex items-center animate-slide-left">
+          <span class="bg-yellow-300 text-gray-900 px-2 py-1 rounded-full text-xs font-bold mr-2 animate-bounce-badge">🎖 Scouts</span>
+          <span>Scouts & Guides Program</span>
+        </li>
+        <li class="flex items-center animate-slide-left">
+          <span class="bg-yellow-300 text-gray-900 px-2 py-1 rounded-full text-xs font-bold mr-2 animate-bounce-badge">💡</span>
+          <span>Innovation & Holistic Learning</span>
+        </li>
+      </ul>
+
+     
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="mt-10 border-t border-white/30 pt-4 text-center text-sm text-white/80 animate-slide-bottom">
+    <p>© 2025 Sabira Govt High School, Sabira, Soro, Balasore | Privacy Policy | Terms & Conditions | Disclaimer</p>
+    <p class="mt-1 italic text-yellow-200">Created & Developed by <span class="font-semibold">Sashi Sekhar Sahoo</span></p>
+    <p class="mt-2 font-semibold italic text-yellow-200">"Educating Generations, Empowering the Future"</p>
+  </div>
+</footer>
+
+
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true, // Infinite loop
+            autoplay: {
+                delay: 3000, // 2.5 sec per slide
+                disableOnInteraction: false, // continue after user interaction
+            },
+
+
+
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+    </script>
+</body>
+
+</html>

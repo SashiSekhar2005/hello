@@ -1,0 +1,7 @@
+/* Animation */
+    @keyframes fadeOut {
+      to {
+        opacity: 2;
+        visibility: hidden;
+      }
+    }
